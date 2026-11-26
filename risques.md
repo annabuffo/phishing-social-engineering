@@ -1,0 +1,1 @@
+#	Conséquences potentielles de l'attaque
